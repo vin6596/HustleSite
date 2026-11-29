@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:09:02.208789+00:00",
+  "generated_at": "2026-11-29T14:48:16.583125+00:00",
   "hackathons": [
     {
       "title": "Kiroween 2026",
@@ -74,11 +74,11 @@
       "source": "Devpost"
     },
     {
-      "title": "AWS MSP AI Hackathon",
+      "title": "Arbiter Hacks V1",
       "org": "Devpost",
       "location": "Online",
-      "type": "Machine Learning/AI Productivity Web",
-      "url": "https://aws-agentic-msp.devpost.com/",
+      "type": "Beginner Friendly Machine Learning/AI Open Ended",
+      "url": "https://arbiter-hacks-v1.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -169,20 +169,29 @@
       "source": "Opportunity Desk"
     },
     {
+      "title": "The\u00a0Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
+      "org": "Opportunities For Africans",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://www.opportunitiesforafricans.com/the-innocent-chukwuma-social-impact-chair-and-fellowship-icsicf-2027-for-young-nigerians/",
+      "tag": "Scholarship",
+      "source": "Opportunities For Africans"
+    },
+    {
+      "title": "The Mono Fellowship Programme 2027 for early-career Nigerian professionals (Monthly stipend available)",
+      "org": "Opportunities For Africans",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://www.opportunitiesforafricans.com/the-mono-fellowship-programme-2027/",
+      "tag": "Scholarship",
+      "source": "Opportunities For Africans"
+    },
+    {
       "title": "The International Capital Market Association (ICMA) Scholarship Programme 2027 for young professionals.",
       "org": "Opportunities For Africans",
       "location": "Abroad",
       "type": "Scholarship",
       "url": "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunities For Africans"
-    },
-    {
-      "title": "The Queen Elizabeth Commonwealth Scholarships (QECS) 2027/2028 for Master\u2019s degree study in a low or middle-income Commonwealth country. (Fully Funded)",
-      "org": "Opportunities For Africans",
-      "location": "Abroad",
-      "type": "Fully-funded",
-      "url": "https://www.opportunitiesforafricans.com/the-queen-elizabeth-commonwealth-scholarships-qecs-2027-2028/",
       "tag": "Scholarship",
       "source": "Opportunities For Africans"
     },
