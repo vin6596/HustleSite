@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:32:52.511773+00:00",
+  "generated_at": "2026-11-30T17:53:26.429733+00:00",
   "hackathons": [
     {
       "title": "Kiroween 2026",
@@ -160,13 +160,40 @@
   ],
   "scholarships": [
     {
-      "title": "Queen Elizabeth Commonwealth Scholarships 2027 (Fully-funded)",
+      "title": "CDC Evaluation Fellowship Program Class of 2027",
       "org": "Opportunity Desk",
       "location": "Abroad",
       "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/11/27/queen-elizabeth-commonwealth-scholarships-2027/",
+      "url": "https://opportunitydesk.org/2026/11/30/cdc-evaluation-fellowship-program-class-of-2027/",
       "tag": "Scholarship",
       "source": "Opportunity Desk"
+    },
+    {
+      "title": "Innocent Chukwuma Social Impact (ICSI) Youth Fellowship Programme 2027-2028",
+      "org": "Opportunity Desk",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://opportunitydesk.org/2026/11/30/icsi-youth-fellowship-programme-2027-2028/",
+      "tag": "Scholarship",
+      "source": "Opportunity Desk"
+    },
+    {
+      "title": "The Merck Group Innovation Cup 2027 for postgraduate students Worldwide (\u20ac25,000 prize and fully funded trip to Darmstadt, Germany)",
+      "org": "Opportunities For Africans",
+      "location": "Abroad",
+      "type": "Fully-funded",
+      "url": "https://www.opportunitiesforafricans.com/merck-group-innovation-cup-2027-for-postgraduate-studentts/",
+      "tag": "Scholarship",
+      "source": "Opportunities For Africans"
+    },
+    {
+      "title": "The Jacobs Foundation CIFAR Research Fellowship 2028/2030 for early- and mid-career researchers (CHF 150\u2019000 in funding)",
+      "org": "Opportunities For Africans",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://www.opportunitiesforafricans.com/the-jacobs-foundation-cifar-research-fellowship-2026-for-early-and-mid-career-researchers/",
+      "tag": "Scholarship",
+      "source": "Opportunities For Africans"
     },
     {
       "title": "The\u00a0Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
@@ -183,15 +210,6 @@
       "location": "Abroad",
       "type": "Scholarship",
       "url": "https://www.opportunitiesforafricans.com/the-mono-fellowship-programme-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunities For Africans"
-    },
-    {
-      "title": "The International Capital Market Association (ICMA) Scholarship Programme 2027 for young professionals.",
-      "org": "Opportunities For Africans",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/",
       "tag": "Scholarship",
       "source": "Opportunities For Africans"
     },
