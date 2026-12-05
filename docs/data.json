@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:23:45.124731+00:00",
+  "generated_at": "2026-12-05T14:56:43.590299+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -65,20 +65,20 @@
       "source": "Devpost"
     },
     {
-      "title": "Relate by Neo4j Hackathon",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Databases Machine Learning/AI Productivity",
-      "url": "https://relate.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Twilio Voice AI Hackathon",
       "org": "Devpost",
       "location": "Online",
       "type": "Machine Learning/AI Communication Voice skills",
       "url": "https://twilio.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Relate by Neo4j Hackathon",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Databases Machine Learning/AI Productivity",
+      "url": "https://relate.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -178,6 +178,15 @@
       "source": "Opportunity Desk"
     },
     {
+      "title": "The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans.",
+      "org": "Opportunities For Africans",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
+      "tag": "Scholarship",
+      "source": "Opportunities For Africans"
+    },
+    {
       "title": "DW Akademie International Media Studies (IMS) Programme 2027 for media professionals to study in Germany (Scholarships Available)",
       "org": "Opportunities For Africans",
       "location": "Abroad",
@@ -192,33 +201,6 @@
       "location": "Abroad",
       "type": "Scholarship",
       "url": "https://www.opportunitiesforafricans.com/the-nordic-africa-institute-claude-ake-visiting-chair-scholarship-2027-for-african-researchers/",
-      "tag": "Scholarship",
-      "source": "Opportunities For Africans"
-    },
-    {
-      "title": "The American University of Beirut (AUB) Mastercard Foundation Scholars Program 2027/2028 for Master\u2019s and PhD study (Fully Funded)",
-      "org": "Opportunities For Africans",
-      "location": "Abroad",
-      "type": "Fully-funded",
-      "url": "https://www.opportunitiesforafricans.com/the-american-university-of-beirut-aub-mastercard-foundation-scholars-program-2027-2028/",
-      "tag": "Scholarship",
-      "source": "Opportunities For Africans"
-    },
-    {
-      "title": "U.S. Department of State Global Undergraduate Exchange Program 2027/2028 (Global UGRAD) for Study in the United States (Fully Funded)",
-      "org": "Opportunities For Africans",
-      "location": "Abroad",
-      "type": "Fully-funded",
-      "url": "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad/",
-      "tag": "Scholarship",
-      "source": "Opportunities For Africans"
-    },
-    {
-      "title": "The Africa Finance Corporation (AFC) 2027 Summer Internship Programme for young Africans (Fully Funded)",
-      "org": "Opportunities For Africans",
-      "location": "Abroad",
-      "type": "Fully-funded",
-      "url": "https://www.opportunitiesforafricans.com/the-africa-finance-corporation-afc-2027-summer-internship-programme/",
       "tag": "Scholarship",
       "source": "Opportunities For Africans"
     },
