@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:46:06.426192+00:00",
+  "generated_at": "2026-12-07T17:57:32.446048+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -160,22 +160,40 @@
   ],
   "scholarships": [
     {
-      "title": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027",
+      "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
       "org": "Opportunity Desk",
       "location": "Abroad",
       "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027/",
+      "url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
       "tag": "Scholarship",
       "source": "Opportunity Desk"
     },
     {
-      "title": "Cornell Tech Digital Life Initiative Postdoc Fellowship 2027-2028",
+      "title": "OpenAI Foundation Fellowship 2027",
       "org": "Opportunity Desk",
       "location": "Abroad",
       "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/04/cornell-tech-digital-life-initiative-postdoc-fellowship-2027-2028/",
+      "url": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
       "tag": "Scholarship",
       "source": "Opportunity Desk"
+    },
+    {
+      "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship\u00a0)",
+      "org": "Opportunities For Africans",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/",
+      "tag": "Scholarship",
+      "source": "Opportunities For Africans"
+    },
+    {
+      "title": "Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme 2027/2028 (Fully Funded)",
+      "org": "Opportunities For Africans",
+      "location": "Abroad",
+      "type": "Fully-funded",
+      "url": "https://www.opportunitiesforafricans.com/islamic-development-bank-isdb-undergraduate-masters-phd-scholarship-programme-2027-2028/",
+      "tag": "Scholarship",
+      "source": "Opportunities For Africans"
     },
     {
       "title": "The CoRE-MH African Migration & Health Policy Dialogue and Training Workshop 2027 for early-career researchers (Fully Funded to Addis Ababa, Ethiopia)",
