@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:57:32.446048+00:00",
+  "generated_at": "2026-12-08T05:58:14.293349+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -7,6 +7,15 @@
       "location": "Online",
       "type": "Machine Learning/AI Enterprise Productivity",
       "url": "https://codegeist2026.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Open Agentic Web Challenge",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Machine Learning/AI Web Social Good",
+      "url": "https://cognizant-agenticweb.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -25,24 +34,6 @@
       "location": "Online",
       "type": "IoT Machine Learning/AI Open Ended",
       "url": "https://qnx.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
-      "title": "Deck the Pixels",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Design Machine Learning/AI Low/No Code",
-      "url": "https://deckthepixels.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
-      "title": "Open Agentic Web Challenge",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Machine Learning/AI Web Social Good",
-      "url": "https://cognizant-agenticweb.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -79,6 +70,15 @@
       "location": "Online",
       "type": "Databases Machine Learning/AI Productivity",
       "url": "https://relate.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Build with AI - PICO Space Program",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "AR/VR Machine Learning/AI Web",
+      "url": "https://pico-space-program.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -176,6 +176,15 @@
       "url": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
       "tag": "Scholarship",
       "source": "Opportunity Desk"
+    },
+    {
+      "title": "The University of Nottingham Developing Solutions Master\u2019s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
+      "org": "Opportunities For Africans",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://www.opportunitiesforafricans.com/the-university-of-nottingham-developing-solutions-masters-scholarships-2027-2028/",
+      "tag": "Scholarship",
+      "source": "Opportunities For Africans"
     },
     {
       "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship\u00a0)",
