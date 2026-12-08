@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:58:14.293349+00:00",
+  "generated_at": "2026-12-08T17:43:20.925563+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -56,6 +56,15 @@
       "source": "Devpost"
     },
     {
+      "title": "UGREEN Hackathon 2026 on AI NAS",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Lifehacks Machine Learning/AI Productivity",
+      "url": "https://ugreenhackathon.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
       "title": "Arbiter Hacks V1",
       "org": "Devpost",
       "location": "Online",
@@ -70,15 +79,6 @@
       "location": "Online",
       "type": "Databases Machine Learning/AI Productivity",
       "url": "https://relate.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
-      "title": "Build with AI - PICO Space Program",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "AR/VR Machine Learning/AI Web",
-      "url": "https://pico-space-program.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -160,20 +160,29 @@
   ],
   "scholarships": [
     {
+      "title": "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)",
+      "org": "Opportunity Desk",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027/",
+      "tag": "Scholarship",
+      "source": "Opportunity Desk"
+    },
+    {
+      "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
+      "org": "Opportunity Desk",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
+      "tag": "Scholarship",
+      "source": "Opportunity Desk"
+    },
+    {
       "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
       "org": "Opportunity Desk",
       "location": "Abroad",
       "type": "Scholarship",
       "url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunity Desk"
-    },
-    {
-      "title": "OpenAI Foundation Fellowship 2027",
-      "org": "Opportunity Desk",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
       "tag": "Scholarship",
       "source": "Opportunity Desk"
     },
@@ -219,15 +228,6 @@
       "location": "Abroad",
       "type": "Scholarship",
       "url": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
-      "tag": "Scholarship",
-      "source": "Opportunities For Africans"
-    },
-    {
-      "title": "DW Akademie International Media Studies (IMS) Programme 2027 for media professionals to study in Germany (Scholarships Available)",
-      "org": "Opportunities For Africans",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://www.opportunitiesforafricans.com/dw-akademie-international-media-studies-ims-programme-2027-for-media-professionals/",
       "tag": "Scholarship",
       "source": "Opportunities For Africans"
     },
