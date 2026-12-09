@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:43:20.925563+00:00",
+  "generated_at": "2026-12-09T03:05:43.737832+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -16,15 +16,6 @@
       "location": "Online",
       "type": "Machine Learning/AI Web Social Good",
       "url": "https://cognizant-agenticweb.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
-      "title": "Reddit\u2019s Game of the Day Hackathon",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Beginner Friendly Gaming",
-      "url": "https://redditgameofday2026.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -79,6 +70,15 @@
       "location": "Online",
       "type": "Databases Machine Learning/AI Productivity",
       "url": "https://relate.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Build with AI - PICO Space Program",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "AR/VR Machine Learning/AI Web",
+      "url": "https://pico-space-program.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
