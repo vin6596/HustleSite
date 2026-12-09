@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:05:43.737832+00:00",
+  "generated_at": "2026-12-09T19:44:52.404619+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -29,20 +29,20 @@
       "source": "Devpost"
     },
     {
-      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Databases Gaming Machine Learning/AI",
-      "url": "https://cloud9.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Twilio Voice AI Hackathon",
       "org": "Devpost",
       "location": "Online",
       "type": "Machine Learning/AI Communication Voice skills",
       "url": "https://twilio.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Databases Gaming Machine Learning/AI",
+      "url": "https://cloud9.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -160,6 +160,24 @@
   ],
   "scholarships": [
     {
+      "title": "Joseph P. Kennedy, Jr. Foundation Public Policy Fellowship 2027",
+      "org": "Opportunity Desk",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://opportunitydesk.org/2026/12/09/joseph-p-kennedy-jr-foundation-public-policy-fellowship-2027/",
+      "tag": "Scholarship",
+      "source": "Opportunity Desk"
+    },
+    {
+      "title": "United Nations DESA Fellowships Programme for Technical Cooperation Capacity Building & Human Resources Development 2026",
+      "org": "Opportunity Desk",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://opportunitydesk.org/2026/12/09/un-desa-fellowships-programme-for-technical-cooperation-capacity-building-human-resources-development-2026/",
+      "tag": "Scholarship",
+      "source": "Opportunity Desk"
+    },
+    {
       "title": "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)",
       "org": "Opportunity Desk",
       "location": "Abroad",
@@ -169,22 +187,13 @@
       "source": "Opportunity Desk"
     },
     {
-      "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
-      "org": "Opportunity Desk",
+      "title": "The University of Pretoria Postdoctoral Research Fellowship 2027  (R360,000 annually)",
+      "org": "Opportunities For Africans",
       "location": "Abroad",
       "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
+      "url": "https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027/",
       "tag": "Scholarship",
-      "source": "Opportunity Desk"
-    },
-    {
-      "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
-      "org": "Opportunity Desk",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunity Desk"
+      "source": "Opportunities For Africans"
     },
     {
       "title": "The University of Nottingham Developing Solutions Master\u2019s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
@@ -219,15 +228,6 @@
       "location": "Abroad",
       "type": "Fully-funded",
       "url": "https://www.opportunitiesforafricans.com/the-core-mh-african-migration-health-policy-dialogue-and-training-workshop-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunities For Africans"
-    },
-    {
-      "title": "The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans.",
-      "org": "Opportunities For Africans",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
       "tag": "Scholarship",
       "source": "Opportunities For Africans"
     },
