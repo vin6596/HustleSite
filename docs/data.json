@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:42:07.354146+00:00",
+  "generated_at": "2026-12-12T21:19:47.959236+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -65,20 +65,20 @@
       "source": "Devpost"
     },
     {
-      "title": "Relate by Neo4j Hackathon",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Databases Machine Learning/AI Productivity",
-      "url": "https://relate.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Build with AI - PICO Space Program",
       "org": "Devpost",
       "location": "Online",
       "type": "AR/VR Machine Learning/AI Web",
       "url": "https://pico-space-program.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "GenHacks",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Beginner Friendly IoT Machine Learning/AI",
+      "url": "https://genhacks-open.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -160,20 +160,20 @@
   ],
   "scholarships": [
     {
+      "title": "FCDO Senior Research Fellowships 2027",
+      "org": "Opportunity Desk",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://opportunitydesk.org/2026/12/12/fcdo-senior-research-fellowships-2027/",
+      "tag": "Scholarship",
+      "source": "Opportunity Desk"
+    },
+    {
       "title": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
       "org": "Opportunity Desk",
       "location": "Abroad",
       "type": "Scholarship",
       "url": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunity Desk"
-    },
-    {
-      "title": "10 Scholarship Opportunities Currently Open \u2013 December 10, 2026",
-      "org": "Opportunity Desk",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/10/10-scholarship-opportunities-currently-open-december-10-2026/",
       "tag": "Scholarship",
       "source": "Opportunity Desk"
     },
