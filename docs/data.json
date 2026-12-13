@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:19:47.959236+00:00",
+  "generated_at": "2026-12-13T20:39:52.977061+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -47,15 +47,6 @@
       "source": "Devpost"
     },
     {
-      "title": "UGREEN Hackathon 2026 on AI NAS",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Lifehacks Machine Learning/AI Productivity",
-      "url": "https://ugreenhackathon.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Arbiter Hacks V1",
       "org": "Devpost",
       "location": "Online",
@@ -79,6 +70,15 @@
       "location": "Online",
       "type": "Beginner Friendly IoT Machine Learning/AI",
       "url": "https://genhacks-open.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "SLAY HACKS",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Beginner Friendly Open Ended Machine Learning/AI",
+      "url": "https://slayy-hacks.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
