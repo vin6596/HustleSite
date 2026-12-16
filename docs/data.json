@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:58:44.588477+00:00",
+  "generated_at": "2026-12-16T01:45:51.578831+00:00",
   "hackathons": [
     {
       "title": "Codegeist 2026: Build with context. Ship with confidence.",
@@ -16,15 +16,6 @@
       "location": "Online",
       "type": "Machine Learning/AI Web Social Good",
       "url": "https://cognizant-agenticweb.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
-      "title": "QNX Global Hackathon",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "IoT Machine Learning/AI Open Ended",
-      "url": "https://qnx.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -79,6 +70,15 @@
       "location": "Online",
       "type": "Beginner Friendly Open Ended Machine Learning/AI",
       "url": "https://slayy-hacks.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Code for Humanity",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Education Machine Learning/AI Web",
+      "url": "https://code-for-humanity.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -160,6 +160,15 @@
   ],
   "scholarships": [
     {
+      "title": "Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 ($70,000 stipend)",
+      "org": "Opportunity Desk",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027/",
+      "tag": "Scholarship",
+      "source": "Opportunity Desk"
+    },
+    {
       "title": "10 Fellowship Opportunities Currently Open \u2013 December 14, 2026",
       "org": "Opportunity Desk",
       "location": "Abroad",
@@ -178,40 +187,13 @@
       "source": "Opportunity Desk"
     },
     {
-      "title": "Govern for America Fellowship 2027 (Paid)",
-      "org": "Opportunity Desk",
+      "title": "The University of Global Health Equity (UGHE) Mastercard Foundation Scholars Program 2028 for African healthcare professionals (Fully Funded)",
+      "org": "Opportunities For Africans",
       "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/14/govern-for-america-fellowship-2027/",
+      "type": "Fully-funded",
+      "url": "https://www.opportunitiesforafricans.com/the-university-of-global-health-equity-ughe-mastercard-foundation-scholars-program-2028/",
       "tag": "Scholarship",
-      "source": "Opportunity Desk"
-    },
-    {
-      "title": "Running Start Fellowship Program 2027 ($2,000 stipend)",
-      "org": "Opportunity Desk",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/14/running-start-fellowship-program-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunity Desk"
-    },
-    {
-      "title": "Running Start/Walmart Congressional Fellowship 2027 ($1,000 stipend)",
-      "org": "Opportunity Desk",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/14/running-start-walmart-congressional-fellowship-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunity Desk"
-    },
-    {
-      "title": "1834 Foundation Fellowship 2027",
-      "org": "Opportunity Desk",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/14/1834-foundation-fellowship-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunity Desk"
+      "source": "Opportunities For Africans"
     },
     {
       "title": "The CREATE Regional Journalist Resilience Training Program 2027 for Southern African Journalists (Fully Funded to Johannesburg, South Africa)",
@@ -246,15 +228,6 @@
       "location": "Abroad",
       "type": "Fully-funded",
       "url": "https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunities For Africans"
-    },
-    {
-      "title": "The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.",
-      "org": "Opportunities For Africans",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://www.opportunitiesforafricans.com/the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-professionals/",
       "tag": "Scholarship",
       "source": "Opportunities For Africans"
     },
