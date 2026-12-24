@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:26:32.316919+00:00",
+  "generated_at": "2026-12-24T12:59:07.620106+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -56,6 +56,15 @@
       "source": "Devpost"
     },
     {
+      "title": "Nebius AI Builder Hackathon",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Machine Learning/AI Beginner Friendly Robotic Process Automation",
+      "url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
       "title": "GenHacks",
       "org": "Devpost",
       "location": "Online",
@@ -70,15 +79,6 @@
       "location": "Online",
       "type": "Beginner Friendly Open Ended Machine Learning/AI",
       "url": "https://slayy-hacks.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
-      "title": "Nebius AI Builder Hackathon",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Machine Learning/AI Beginner Friendly Robotic Process Automation",
-      "url": "https://nebiusaibuilderhackathon.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -159,60 +159,6 @@
     }
   ],
   "scholarships": [
-    {
-      "title": "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
-      "org": "Opportunity Desk",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunity Desk"
-    },
-    {
-      "title": "Public AI Policy Fellowship 2027 (up to $1,000)",
-      "org": "Opportunity Desk",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/21/public-ai-policy-fellowship-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunity Desk"
-    },
-    {
-      "title": "Columbia SPS CUNY Fellowship 2027 (Funded)",
-      "org": "Opportunity Desk",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/",
-      "tag": "Scholarship",
-      "source": "Opportunity Desk"
-    },
-    {
-      "title": "Rosalynn Carter Fellowships for Mental Health Journalism 2027-2028 ($10,000 stipend)",
-      "org": "Opportunity Desk",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/21/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028/",
-      "tag": "Scholarship",
-      "source": "Opportunity Desk"
-    },
-    {
-      "title": "60 Master\u2019s, PhD Scholarships and Fellowship Opportunities\u00a0Currently Open \u2013 December 20, 2026.",
-      "org": "Opportunity Desk",
-      "location": "Abroad",
-      "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
-      "tag": "Scholarship",
-      "source": "Opportunity Desk"
-    },
-    {
-      "title": "The Africa Centre for Energy Policy (ACEP) Next Generation Resource Governance Leaders Program Cohort 12 for young Africans (Fully Funded to Accra)",
-      "org": "Opportunities For Africans",
-      "location": "Abroad",
-      "type": "Fully-funded",
-      "url": "https://www.opportunitiesforafricans.com/the-africa-centre-for-energy-policy-acep-next-generation-resource-governance-leaders-program-cohort-12/",
-      "tag": "Scholarship",
-      "source": "Opportunities For Africans"
-    },
     {
       "title": "Chevening Scholarships (UK, fully funded)",
       "org": "Chevening",
