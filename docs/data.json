@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:52:15.919652+00:00",
+  "generated_at": "2026-12-25T22:19:38.010830+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -74,11 +74,11 @@
       "source": "Devpost"
     },
     {
-      "title": "SLAY HACKS",
+      "title": "Zyrelyx Global AI Hackathon",
       "org": "Devpost",
       "location": "Online",
-      "type": "Beginner Friendly Open Ended Machine Learning/AI",
-      "url": "https://slayy-hacks.devpost.com/",
+      "type": "Machine Learning/AI Open Ended Web",
+      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
