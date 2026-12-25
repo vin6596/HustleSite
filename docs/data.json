@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:21:54.207918+00:00",
+  "generated_at": "2026-12-25T12:52:15.919652+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -159,6 +159,42 @@
     }
   ],
   "scholarships": [
+    {
+      "title": "Elevate Africa Fellowship 2027 for African Professionals",
+      "org": "Opportunity Desk",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://opportunitydesk.org/2026/12/25/elevate-africa-fellowship-2027/",
+      "tag": "Scholarship",
+      "source": "Opportunity Desk"
+    },
+    {
+      "title": "Physical AI Fellowship 2027 for Startups",
+      "org": "Opportunity Desk",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/",
+      "tag": "Scholarship",
+      "source": "Opportunity Desk"
+    },
+    {
+      "title": "Constellations Fellowship Spring 2027 ($1,000 stipend)",
+      "org": "Opportunity Desk",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://opportunitydesk.org/2026/12/25/constellations-fellowship-spring-2027/",
+      "tag": "Scholarship",
+      "source": "Opportunity Desk"
+    },
+    {
+      "title": "BlueDot Impact Deep Field Fellowship 2027 (Funded trip to San Francisco + $10,000 stipend)",
+      "org": "Opportunity Desk",
+      "location": "Abroad",
+      "type": "Scholarship",
+      "url": "https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/",
+      "tag": "Scholarship",
+      "source": "Opportunity Desk"
+    },
     {
       "title": "Chevening Scholarships (UK, fully funded)",
       "org": "Chevening",
