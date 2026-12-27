@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:14:33.853385+00:00",
+  "generated_at": "2026-12-27T12:24:25.052482+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -65,20 +65,20 @@
       "source": "Devpost"
     },
     {
-      "title": "GenHacks",
-      "org": "Devpost",
-      "location": "Online",
-      "type": "Beginner Friendly IoT Machine Learning/AI",
-      "url": "https://genhacks-open.devpost.com/",
-      "tag": "Hackathon",
-      "source": "Devpost"
-    },
-    {
       "title": "Zyrelyx Global AI Hackathon",
       "org": "Devpost",
       "location": "Online",
       "type": "Machine Learning/AI Open Ended Web",
       "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "tag": "Hackathon",
+      "source": "Devpost"
+    },
+    {
+      "title": "Code for Humanity",
+      "org": "Devpost",
+      "location": "Online",
+      "type": "Education Machine Learning/AI Web",
+      "url": "https://code-for-humanity.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
