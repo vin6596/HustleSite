@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:42:20.484356+00:00",
+  "generated_at": "2026-12-31T22:58:41.294313+00:00",
   "hackathons": [
     {
       "title": "Open Agentic Web Challenge",
@@ -56,11 +56,11 @@
       "source": "Devpost"
     },
     {
-      "title": "Zyrelyx Global AI Hackathon",
+      "title": "Syntax Hacks 2026",
       "org": "Devpost",
       "location": "Online",
-      "type": "Machine Learning/AI Open Ended Web",
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+      "type": "Open Ended",
+      "url": "https://syntax-hacks-2026.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -74,11 +74,11 @@
       "source": "Devpost"
     },
     {
-      "title": "Syntax Hacks 2026",
+      "title": "Learn AR with SPECS",
       "org": "Devpost",
       "location": "Online",
-      "type": "Open Ended",
-      "url": "https://syntax-hacks-2026.devpost.com/",
+      "type": "AR/VR Machine Learning/AI Design",
+      "url": "https://learn-specs.devpost.com/",
       "tag": "Hackathon",
       "source": "Devpost"
     },
@@ -187,13 +187,22 @@
       "source": "Opportunity Desk"
     },
     {
-      "title": "SRCD U.S. Policy Fellowship Program 2027-2028",
-      "org": "Opportunity Desk",
+      "title": "Petroleum Technology Development Fund (PTDF) 2027/2028 Overseas Postgraduate (Masters & PhD) Scholarship Scheme for study in the United Kingdom, Germany, France and Malaysia (Fully Funded)",
+      "org": "Opportunities For Africans",
+      "location": "Abroad",
+      "type": "Fully-funded",
+      "url": "https://www.opportunitiesforafricans.com/petroleum-technology-development-fund-ptdf-2027-2028-overseas-postgraduate-masters-phd-scholarship-scheme/",
+      "tag": "Scholarship",
+      "source": "Opportunities For Africans"
+    },
+    {
+      "title": "The Masakhane Research Foundation paid research fellowship\u00a02027 for early-career African researchers\u00a0 ($10,000 stipend)",
+      "org": "Opportunities For Africans",
       "location": "Abroad",
       "type": "Scholarship",
-      "url": "https://opportunitydesk.org/2026/12/31/srcd-us-policy-fellowship-program-2027-2028/",
+      "url": "https://www.opportunitiesforafricans.com/the-masakhane-research-foundation-paid-research-fellowship-2027/",
       "tag": "Scholarship",
-      "source": "Opportunity Desk"
+      "source": "Opportunities For Africans"
     },
     {
       "title": "HumAngle Strengthening Community Journalism and Human Rights Advocacy in Northern Nigeria Fellowship II\u00a0for community journalists and advocates\u00a0(Monthly Stipend)",
